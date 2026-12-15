@@ -53,6 +53,34 @@ function ThankYou() {
               you'll build real AI workflows that save you 10+ hours every week.
             </p>
 
+            <section className="mt-7 rounded-2xl border border-primary/25 bg-primary/5 p-4 text-left sm:p-5" aria-labelledby="prerequisite-video-title">
+              <h2 id="prerequisite-video-title" className="text-lg font-bold">
+                Complete These Prerequisites
+              </h2>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Please watch this video before the workshop.
+              </p>
+              <div className="mt-4 aspect-video overflow-hidden rounded-xl border border-border bg-black">
+                <iframe
+                  className="h-full w-full"
+                  src="https://www.youtube-nocookie.com/embed/K1B7MY1EFC4"
+                  title="Workshop prerequisites video"
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+              <a
+                className="mt-3 inline-flex text-sm font-semibold text-primary underline-offset-4 hover:underline"
+                href="https://www.youtube.com/watch?v=K1B7MY1EFC4"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                If the player doesn’t load, open the video on YouTube →
+              </a>
+            </section>
+
             {/* Workshop details */}
             <div className="mt-7 grid grid-cols-2 gap-3 text-left">
               <div className="rounded-xl border border-primary/25 bg-primary/5 p-4">
