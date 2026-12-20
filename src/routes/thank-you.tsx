@@ -1,17 +1,22 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { CheckCircle2, MessageCircle, Sparkles, ShieldCheck, Calendar, Clock, Users, Gift } from "lucide-react";
+import { ArrowRight, CheckCircle2, MessageCircle, Sparkles, ShieldCheck, Calendar, Clock, Users, Gift } from "lucide-react";
 import { SiteFooter } from "@/components/landing/SiteFooter";
 import { WEBINAR } from "@/lib/webinar";
 
 const WHATSAPP_URL = "https://chat.whatsapp.com/LgykPAzICLw8BPJdu3E0Zu";
+const VIP_PASS_URL = "https://learn.coachshwetagupta.com/l/d87e3e6734";
 
 export const Route = createFileRoute("/thank-you")({
   component: ThankYou,
   head: () => ({
     meta: [
-      { title: "You're In! — Claude 101 Workshop" },
-      { name: "description", content: "You've successfully reserved your seat for the Claude 101 Workshop. Join the WhatsApp community for access details." },
+      { title: "You're In! — AI & Automation Masterclass" },
+      { name: "description", content: "Your AI & Automation Masterclass seat is confirmed. Join the WhatsApp community, then explore the optional VIP Pass for the workshop recording and extra resources." },
+      { property: "og:title", content: "You're In! — AI & Automation Masterclass" },
+      { property: "og:description", content: "Join the WhatsApp community and discover the optional VIP Pass for the workshop recording and extra resources." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
     ],
   }),
@@ -134,6 +139,35 @@ function ThankYou() {
                 <ShieldCheck className="inline h-3 w-3 text-primary" /> Safe & private group · No spam
               </p>
             </div>
+
+            {/* Optional VIP upgrade, shown after the WhatsApp join step */}
+            <section className="mt-7 rounded-2xl border-2 border-primary/30 bg-primary/5 p-5 text-left sm:p-6" aria-labelledby="vip-upgrade-title">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                <Sparkles className="h-3.5 w-3.5" /> Optional VIP Upgrade
+              </span>
+              <h2 id="vip-upgrade-title" className="mt-3 text-xl font-black sm:text-2xl">
+                Step 2 — Get More from Your Workshop
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                After joining the WhatsApp community, upgrade to the VIP Pass for the workshop recording and extra resources you can revisit and use at your own pace.
+              </p>
+              <div className="mt-4 flex flex-col gap-2 text-sm font-medium text-foreground/90 sm:flex-row sm:gap-5">
+                <span className="inline-flex items-center gap-2"><CheckCircle2 className="h-4 w-4 shrink-0 text-primary" /> Workshop recording</span>
+                <span className="inline-flex items-center gap-2"><CheckCircle2 className="h-4 w-4 shrink-0 text-primary" /> Additional practical resources</span>
+              </div>
+              <a
+                href={VIP_PASS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 group flex w-full items-center justify-center gap-2 rounded-xl bg-accent-gradient px-6 py-4 text-center font-extrabold text-primary-foreground shadow-lg btn-glow transition hover:scale-[1.01] active:scale-[0.99]"
+              >
+                Unlock My VIP Pass
+                <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+              </a>
+              <p className="mt-3 text-center text-xs text-muted-foreground">
+                A small upgrade fee · Secure payment
+              </p>
+            </section>
 
             {/* What's next */}
             <div className="mt-7 grid sm:grid-cols-3 gap-3 text-left">
