@@ -3,12 +3,12 @@
 // (landing hero, reserve card, urgency sections, thank-you) reads from here.
 
 export const WEBINAR = {
-  /** Short date shown on cards, e.g. "27 December" */
-  date: "27 December",
+  /** Short date shown on cards, e.g. "3 January" */
+  date: "3 January",
   /** Time with timezone, e.g. "9:30 AM GST" */
   time: "9:30 AM GST",
   /** Combined short form for the thank-you page */
-  dateTimeShort: "27 December, 9:30 AM",
+  dateTimeShort: "3 January, 9:30 AM",
   /** Regular (strikethrough) price */
   regularPrice: "AED 99",
   /** Current offer price */
